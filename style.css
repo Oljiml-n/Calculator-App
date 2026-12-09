@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#calculator {
+    max-width: 500px;
+    margin: auto;
+}
+#display{
+    background-color: #d9d9e0;
+    color: black;
+    border: none;
+    width: 100%;
+    margin: 5rem auto 10px auto;
+    border-radius: 20px;
+    padding: 1rem;
+    font-size: 3rem;
+    text-align: left;
+}
+
+.calc-btn{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.calc-btn {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+}
+
+.func {
+    background-color: hsl(240 20% 82%);
+    font-size: 0.9rem;
+}
+.func:hover  { 
+    background-color: hsl(240 20% 90%);
+}
+.func:active { 
+    background-color: hsl(240 20% 95%);
+}
+
+.calc-btn .clr {
+    background-color: hsl(0, 87%, 58%);
+}
+.calc-btn .clr:hover {
+    background-color: hsl(0 92% 63.5%);
+    transition: background-color 100ms ease-in-out;
+}
+.calc-btn .clr:active {
+    background-color: hsl(0 92% 70%);
+}
+
+button {
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background-color:  hsl(240 8% 75%);
+    cursor: pointer;
+}
+
+button:hover {
+    background-color:  hsl(240 8% 85%);
+    transition: background-color 100ms ease-in-out;
+}
+button:active {
+    background-color:  hsl(240 8% 90%);
+}
+
+.oper {
+    background-color: hsl(240, 2%, 88%);
+    font-weight: 500;
+}
+.oper:hover {
+    background-color: hsl(240 17% 94%);
+    transition: background-color 100ms ease-in-out;
+}
+.oper:active {
+    background-color: hsl(240 17% 97%);
+}
+
+.decimal {
+    font-weight: 900;
+}
+
+.eql-btn {
+    grid-column: span 3;
+    background-color: hsl(240 52% 28%);
+    color: #ffffff;
+    font-size: 1.2rem;
+}
+.eql-btn:hover {
+    background-color: hsl(240 52% 40%);
+    color: #ffffff;
+    transition: background-color 100ms ease-in-out;
+}
+.eql-btn:active {
+    background-color: hsl(240 52% 45%);
+    color: #ffffff;
+}
+
+@media (max-width: 500px) {
+    #calculator {
+    max-width: 360px;
+    margin: auto;
+}
+}
